@@ -28,6 +28,7 @@ set $transparent #00000000
 set $workspace1 1-കളരി
 set $workspace2 2-chat
 set $workspace3 3-അലയൽ
+set $workspace4 4-സംഗീതം
 set $workspace5 5-സിനിമ
 
 # Windows button
@@ -244,11 +245,11 @@ assign [class="(?i)chrome"] $workspace3
 for_window [class="(?i)chrome"] focus
 assign [class="(?i)Konsole"] $workspace2
 assign [class="(?i)Slack"] $workspace2
-assign [class="(?i)Clementine"] 4-സംഗീതം
-assign [class="(?i)Telegram"] 4-സംഗീതം
-assign [class="(?i)Element"] 4-സംഗീതം
-assign [class="(?i)thunderbird"] $workspace5
-assign [class="(?i)kmail"] $workspace5
+assign [class="(?i)Clementine"] $workspace4
+assign [class="(?i)Telegram"] $workspace4
+assign [class="(?i)Element"] $workspace4
+assign [class="(?i)thunderbird"] $workspace4
+assign [class="(?i)kmail"] $workspace4
 assign [class="(?i)smplayer"] $workspace5
 assign [class="(?i)firefox"] $workspace3
 for_window [class="(?i)firefox"] focus
